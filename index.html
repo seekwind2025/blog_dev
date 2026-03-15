@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>日常记录 | 个人博客</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-a" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-b" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark">B</span>
+        <div class="brand-text">
+          <p class="brand-title">日常记录</p>
+          <p class="brand-sub">写给未来的自己</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#latest">最新</a>
+        <a href="#journal">日常</a>
+        <a href="#topics">专题</a>
+        <a href="#about">关于</a>
+      </nav>
+      <button class="cta">写一条</button>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">今日片段 · 2026</p>
+          <h1>把普通的一天，写成值得回忆的故事。</h1>
+          <p class="lead">
+            这是一页用于日常记录的博客首页，适合记录想法、感受、工作进展与生活碎片。
+            你可以把它当作一个温暖的时间胶囊。
+          </p>
+          <div class="hero-actions">
+            <button class="primary">开始记录</button>
+            <button class="ghost">浏览归档</button>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <p class="meta-label">本周记录</p>
+              <p class="meta-value">5 篇</p>
+            </div>
+            <div>
+              <p class="meta-label">本月主题</p>
+              <p class="meta-value">专注与节奏</p>
+            </div>
+            <div>
+              <p class="meta-label">心情曲线</p>
+              <p class="meta-value">稳定上扬</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <p>今日标签</p>
+            <span>03 / 15</span>
+          </div>
+          <ul class="tag-list">
+            <li>晨跑</li>
+            <li>项目复盘</li>
+            <li>读书笔记</li>
+            <li>微小习惯</li>
+          </ul>
+          <div class="card-note">
+            <p>记得把感受写完整：发生了什么、我在想什么、我想留下些什么。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="latest" class="section">
+        <div class="section-title">
+          <h2>最新记录</h2>
+          <p>保持书写，生活会变得更有层次。</p>
+        </div>
+        <div class="search-bar">
+          <input
+            id="post-search"
+            type="search"
+            placeholder="搜索记录标题或内容..."
+            aria-label="搜索记录"
+          />
+          <span id="search-count">3 篇</span>
+        </div>
+        <div class="cards">
+          <article class="post-card" data-title="清晨跑步后的清醒感" data-tags="运动 能量">
+            <p class="post-date">03 / 15 · 早晨</p>
+            <h3>清晨跑步后的清醒感</h3>
+            <p>
+              空气很凉，呼吸里有一点甜。跑完之后做了十分钟拉伸，
+              感觉整个人被重新启动。
+            </p>
+            <div class="post-meta">
+              <span>运动</span>
+              <span>能量值 8/10</span>
+            </div>
+          </article>
+          <article class="post-card" data-title="项目复盘：更清晰的节奏" data-tags="工作 专注">
+            <p class="post-date">03 / 14 · 下午</p>
+            <h3>项目复盘：更清晰的节奏</h3>
+            <p>
+              今天把项目拆成三段，发现最重要的是让每一段都有结束感。
+              这样才能放心开始下一段。
+            </p>
+            <div class="post-meta">
+              <span>工作</span>
+              <span>专注度 7/10</span>
+            </div>
+          </article>
+          <article class="post-card" data-title="读书随想：节奏感不是效率" data-tags="阅读 心情">
+            <p class="post-date">03 / 13 · 夜晚</p>
+            <h3>读书随想：节奏感不是效率</h3>
+            <p>
+              书里写到“节奏感是一种能量管理”。我意识到自己不是缺效率，
+              而是缺规律性的停顿。
+            </p>
+            <div class="post-meta">
+              <span>阅读</span>
+              <span>心情 9/10</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="journal" class="section split">
+        <div class="section-title">
+          <h2>日常清单</h2>
+          <p>用更轻量的方式记录日子。</p>
+        </div>
+        <div class="journal-controls">
+          <p>点击条目即可编辑，自动保存到本地。</p>
+          <div class="journal-actions">
+            <button class="ghost" id="journal-reset">恢复默认</button>
+            <span class="journal-status" id="journal-status">已保存</span>
+          </div>
+        </div>
+        <div class="journal-grid">
+          <div class="journal" data-journal="done">
+            <h3>今天完成的三件事</h3>
+            <ul class="editable-list" contenteditable="true">
+              <li>完成健身计划与拉伸</li>
+              <li>整理本周任务清单</li>
+              <li>写下两段随想</li>
+            </ul>
+          </div>
+          <div class="journal" data-journal="smile">
+            <h3>让我微笑的瞬间</h3>
+            <ul class="editable-list" contenteditable="true">
+              <li>路过花店时闻到的香气</li>
+              <li>午后阳光洒在书桌上</li>
+              <li>朋友发来的一张旧照片</li>
+            </ul>
+          </div>
+          <div class="journal" data-journal="next">
+            <h3>明天想继续的事</h3>
+            <ul class="editable-list" contenteditable="true">
+              <li>继续拆解项目里程碑</li>
+              <li>读完剩下的两章</li>
+              <li>为周末安排一次短途散步</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="topics" class="section">
+        <div class="section-title">
+          <h2>专题记录</h2>
+          <p>为长期主题建立“思想存档”。</p>
+        </div>
+        <div class="topic-grid">
+          <div class="topic-card">
+            <h3>习惯养成</h3>
+            <p>记录习惯的触发点、难点和成就感。</p>
+            <button class="ghost">查看 12 篇</button>
+          </div>
+          <div class="topic-card">
+            <h3>工作方法</h3>
+            <p>收集适合自己的流程模板与反思。</p>
+            <button class="ghost">查看 8 篇</button>
+          </div>
+          <div class="topic-card">
+            <h3>情绪日记</h3>
+            <p>用温柔的方式记录情绪的流动。</p>
+            <button class="ghost">查看 15 篇</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-title">
+          <h2>关于这个博客</h2>
+          <p>给自己的一份小型私人宇宙。</p>
+        </div>
+        <div class="about">
+          <p>
+            这里没有完美的措辞，只有真实的感受。你可以记录今天的想法、
+            未来的计划、甚至一首随手写下的小诗。保持输出，生活会慢慢被看见。
+          </p>
+          <button class="primary">编辑介绍</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 日常记录 Blog. 记录日常，珍藏时光。</p>
+      <div class="footer-links">
+        <a href="#">RSS</a>
+        <a href="#">归档</a>
+        <a href="#">联系</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
